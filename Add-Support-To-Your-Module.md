@@ -42,9 +42,7 @@ if(game.modules.get("blind-roll-skills")?.active){
 }
 
 // ... Do more things with myRollData ... 
-
+```
 
 ### 5. Let Me Know!
 If you let me know that you've added support, I can add your module to the appropriate compatibility list so people are aware.
-
-```
