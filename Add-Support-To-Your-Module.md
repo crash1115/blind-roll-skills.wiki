@@ -39,6 +39,8 @@ How you use the return from the API call to Automatic Blind Rolls will vary base
 if(game.modules.get("blind-roll-skills")?.active){
   let forceRollBlind = AutoBlindRolls.makeSkillBlind(skillId);
   myRollData.blind = forceRollBlind;
+} else {
+  myRollData.blind = */some other logic goes here/*;
 }
 
 // ... Do more things with myRollData ... 
