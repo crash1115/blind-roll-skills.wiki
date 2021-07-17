@@ -34,6 +34,7 @@ if(game.modules.get("blind-roll-skills")?.active){
 ### 4. Finish up
 How you use the return from the API call to Automatic Blind Rolls will vary based on where this logic is actually occurring, so again, I can't really tell you exactly what to do here. It might look something like this, if the data you're working with is called `myRollData`:
 
+
 ```js
 if(game.modules.get("blind-roll-skills")?.active){
   let forceRollBlind = AutoBlindRolls.makeSkillBlind(skillId);
@@ -42,5 +43,8 @@ if(game.modules.get("blind-roll-skills")?.active){
 
 // ... Do more things with myRollData ... 
 
+
+### 5. Let Me Know!
+If you let me know that you've added support, I can add your module to the appropriate compatibility list so people are aware.
 
 ```
