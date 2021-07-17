@@ -40,5 +40,7 @@ if(game.modules.get("blind-roll-skills")?.active){
   myRollData.blind = forceRollBlind;
 }
 
+// ... Do more things with myRollData ... 
+
 
 ```
