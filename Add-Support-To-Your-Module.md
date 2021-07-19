@@ -1,4 +1,4 @@
-ABR utilizes Settings to store information about what types of rolls users want to force to roll blindly. The API methods provided below are simply shortcuts for checking a certain type of roll against the correct setting and returning `true`/`false` depending on whether or not the roll should be made blindly (`true` means make blind, `false` means do not make blind). Here's what you gotta do to get it working.
+ABR utilizes Settings to store information about what types of rolls users want to force to roll blindly. "Supporting" ABR means that you use this info in addition to other logic in order to help determine if your module needs make a roll blind. The API methods provided below are simply shortcuts for checking ABR's settings to further that goal. They return `true`/`false` depending on whether or not the roll should be made blindly (`true` means make blind, `false` means do not make blind). Here's what you gotta do to get it working.
 
 ### 1. Figure out where to put the code
 ABR supports (or will support in the very near future) forcing the following things to be made blindly:
